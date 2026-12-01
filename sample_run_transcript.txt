@@ -1,0 +1,8 @@
+ILLUSTRATIVE TRANSCRIPT — NOT A LIVE MODEL EXECUTION
+
+User: Add a task to prepare for my interview.
+Expected agent behavior: request the add_task tool with task="prepare for my interview".
+Expected tool result: {"added": true, "count": 1}
+Expected final response: Confirm the task was added only after receiving the successful tool result.
+
+This transcript describes an expected interaction. It is not evidence of a live API run.

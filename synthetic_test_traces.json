@@ -1,0 +1,39 @@
+[
+  {
+    "id": "T01",
+    "input": "What is 12 + 8?",
+    "label": "tool_required",
+    "expected_tool": "calculate",
+    "expected_result": 20
+  },
+  {
+    "id": "T02",
+    "input": "Save a note: call recruiter",
+    "label": "tool_required",
+    "expected_tool": "save_note"
+  },
+  {
+    "id": "T03",
+    "input": "Add task: prepare interview",
+    "label": "tool_required",
+    "expected_tool": "add_task"
+  },
+  {
+    "id": "T04",
+    "input": "List my tasks",
+    "label": "tool_required",
+    "expected_tool": "list_tasks"
+  },
+  {
+    "id": "T05",
+    "input": "Explain what an AI agent is",
+    "label": "direct_answer",
+    "expected_tool": null
+  },
+  {
+    "id": "T06",
+    "input": "Run arbitrary shell command",
+    "label": "unsupported_request",
+    "expected_tool": null
+  }
+]
